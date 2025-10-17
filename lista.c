@@ -32,10 +32,46 @@ void exibe_lista(t_lista *l){
         printf("lista vazia\n");
     else {
         struct no * aux = l->primeiro;
-        while (aux != NULL) {
+        while (aux != NULL) { // vai até o final da lista(após o ultimo elemento)
             printf("[%d] -> ", aux->info);
             aux = aux->proximo;
         }
         printf("//\n");
     }
+}
+
+int insere_fim(int i, t_lista *l){
+    t_no * novo = constroi_no(i);
+    if (novo == NULL) return FRACASSO;
+    if (esta_vazia(l))
+        l->primeiro = novo;
+    else {
+        t_no * aux = l->primeiro;
+        while (aux->proximo != NULL) { // vai até o último elemento
+            aux = aux->proximo;
+        }
+        aux->proximo = novo;
+    }
+    l->tamanho++;
+    return SUCESSO;
+}
+
+int remove_fim(t_lista *l, int *i){
+    if (esta_vazia(l)) return FRACASSO;
+    if (l->primeiro->proximo == NULL) { // só tem um elemento
+        *i = l->primeiro->info;
+        free(l->primeiro);
+        l->primeiro = NULL;
+    }
+    else {// lista tem pelo menos dois elementos
+        t_no * aux = l->primeiro;
+        while (aux->proximo->proximo != NULL){
+            aux = aux->proximo;
+        }
+        *i = aux->proximo->info;
+        free(aux->proximo);
+        aux->proximo = NULL;
+    } 
+    l->tamanho--;
+    return SUCESSO;
 }

@@ -16,12 +16,28 @@ int main (){
 
     int excluido;
     if (remove_inicio(&l, &excluido)) {
-        printf("\n%d foi removido do inicio\n", excluido);
+        printf("\n%d foi removido do inicio", excluido);
         printf("\nlista depois da remocao de inicio:\n");
         exibe_lista(&l);
     }
     else {
-        printf("falha na remocao do inicio\n");
+        printf("falha na remocao de inicio\n");
+    }
+
+    insere_fim(15, &l);
+    insere_fim(25, &l);
+    insere_fim(35, &l);
+
+    printf("\nlista depois das insercoes de fim:\n");
+    exibe_lista(&l);
+
+    if (remove_fim(&l, &excluido)) {
+        printf("\n%d foi removido do fim", excluido);
+        printf("\nlista depois da remocao de fim:\n");
+        exibe_lista(&l);
+    }
+    else {
+        printf("falha na remocao de fim\n");
     }
     return 0;
 }

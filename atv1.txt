@@ -1,0 +1,14 @@
+Atividade 01
+
+1. Descreva as motivações para o desenvolvimento de aplicações baseadas em internet?
+  Disponibilidade, portabilidade, segurança, configuração, integração, escalabilidade. Permitem o compartilhamento de dados, informacoes e servicos e permitem o acesso a todos os recursos dos conceitos de sistema distribuído e processamento avançado.
+
+
+2. Quais as funções de um servidor de aplicação?
+  Armazena as páginas e arquivos, cuida da segurança, gerencia as conexões, configura os sites.
+
+
+3. Quais as diferencas das camadas de frontend e backend?
+  Frontend é a interface que o usuário vê e interage, tem foco na experiência do usuário, no design e na interatividade. Utiliza HTML, CSS e JavaScript.
+  Já o backend é focado no servidor, no banco de dados e na lógica da aplicação. Tem foco no processamento de dados, regras de negócio, autenticação, segurança e desempenho. Utiliza Python, Java, PHP, Ruby, Node.js.
+  
